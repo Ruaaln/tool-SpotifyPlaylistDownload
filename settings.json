@@ -1,0 +1,7 @@
+{
+    "spotify": {
+        "client_id": "your_api",
+        "client_secret": "your_secret"
+    },
+    "spotify_username": "your_user_name"
+}
